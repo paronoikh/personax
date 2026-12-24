@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PersonaX - Gizlilik Siyasəti</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background: linear-gradient(135deg, #0a0a1a 0%, #1a1a2e 50%, #16213e 100%);
+      color: #e0e0e0;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 24px;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 48px;
+      padding: 40px 24px;
+      background: rgba(108, 92, 231, 0.1);
+      border-radius: 20px;
+      border: 1px solid rgba(108, 92, 231, 0.2);
+    }
+    .header h1 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #6c5ce7, #a855f7, #ec4899);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 8px;
+    }
+    .header .subtitle {
+      color: #a0a0b8;
+      font-size: 1rem;
+    }
+    .header .date {
+      color: #888;
+      font-size: 0.85rem;
+      margin-top: 12px;
+    }
+    .section {
+      margin-bottom: 36px;
+      padding: 28px;
+      background: rgba(255, 255, 255, 0.03);
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .section h2 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #a855f7;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .section h2 .emoji { font-size: 1.4rem; }
+    .section p { color: #c0c0d0; margin-bottom: 12px; font-size: 0.95rem; }
+    .section ul {
+      list-style: none;
+      padding: 0;
+    }
+    .section ul li {
+      padding: 8px 0 8px 24px;
+      position: relative;
+      color: #b0b0c8;
+      font-size: 0.95rem;
+    }
+    .section ul li::before {
+      content: '•';
+      position: absolute;
+      left: 8px;
+      color: #6c5ce7;
+      font-weight: bold;
+    }
+    .highlight {
+      background: rgba(108, 92, 231, 0.15);
+      border-left: 3px solid #6c5ce7;
+      padding: 16px 20px;
+      border-radius: 0 12px 12px 0;
+      margin: 16px 0;
+    }
+    .highlight p { color: #d0d0e0; margin: 0; }
+    .footer {
+      text-align: center;
+      padding: 32px;
+      color: #666;
+      font-size: 0.85rem;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      margin-top: 40px;
+    }
+    a { color: #a855f7; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    @media (max-width: 600px) {
+      .container { padding: 20px 16px; }
+      .header h1 { font-size: 1.6rem; }
+      .section { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🔮 PersonaX</h1>
+      <div class="subtitle">Gizlilik Siyasəti / Privacy Policy</div>
+      <div class="date">Son yenilənmə / Last updated: 24 Dekabr 2026</div>
+    </div>
+
+    <div class="section">
+      <h2><span class="emoji">📋</span> Giriş / Introduction</h2>
+      <p>PersonaX tətbiqi ("biz", "bizim", "Tətbiq") istifadəçilərin məxfiliyinə hörmət edir. Bu Gizlilik Siyasəti tətbiqimizin hansı məlumatları topladığını, necə istifadə etdiyini və qoruduğunu izah edir.</p>
+      <p>PersonaX application ("we", "our", "App") respects the privacy of its users. This Privacy Policy explains what data our application collects, how it uses and protects it.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="emoji">📊</span> Topladığımız Məlumatlar / Data We Collect</h2>
+      <p>Tətbiq hesab, e-poçt və ya şifrə tələb etmir / The app does not require an account, email or password.</p>
+      <p><strong>İstifadəçi tərəfindən daxil edilən məlumatlar / User-provided data:</strong></p>
+      <ul>
+        <li>Analiz üçün daxil edilən mesaj mətnləri / Message texts entered for analysis</li>
+        <li>OCR üçün yüklənən ekran görüntüləri / Screenshots uploaded for OCR</li>
+        <li>Flört rejimi üçün daxil edilən mesajlar / Messages entered for Flirt mode</li>
+        <li>Söhbət başlatıcılar üçün daxil edilən mövzular / Topics entered for Conversation Starters</li>
+      </ul>
+      <p><strong>Avtomatik toplanan məlumatlar / Automatically collected data:</strong></p>
+      <ul>
+        <li>Dil seçimi / Language preference</li>
+        <li>Tema seçimi / Theme preference</li>
+        <li>Analiz tarixçəsi / Analysis history</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="emoji">🎯</span> Məlumatların İstifadəsi / How We Use Data</h2>
+      <p>Topladığımız məlumatları aşağıdakı məqsədlərlə istifadə edirik / We use collected data for the following purposes:</p>
+      <ul>
+        <li>Mesaj analizi xidmətini təmin etmək (şəxsiyyət tipi, maraq səviyyəsi, niyyət, ton) / Providing message analysis service (personality type, interest level, intention, tone)</li>
+        <li>Ağıllı cavab təklifləri yaratmaq / Generating smart reply suggestions</li>
+        <li>Flört rejimi cavabları yaratmaq / Generating Flirt mode replies</li>
+        <li>Söhbət başlatıcıları yaratmaq / Generating Conversation Starters</li>
+        <li>Analiz tarixçənizi saxlamaq / Storing your analysis history</li>
+        <li>Tətbiq təcrübənizi fərdiləşdirmək (dil, tema) / Personalizing your app experience (language, theme)</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="emoji">🤖</span> Süni İntellekt (AI) İstifadəsi / AI Usage</h2>
+      <p>PersonaX süni intellekt (AI) texnologiyasından istifadə edir. Daxil etdiyiniz mesajlar AI modeli tərəfindən analiz edilir.</p>
+      <p>PersonaX uses artificial intelligence (AI) technology. Messages you enter are analyzed by an AI model.</p>
+      <div class="highlight">
+        <p><strong>Vacib / Important:</strong> AI analizi əyləncə məqsədlidir və peşəkar psixoloji qiymətləndirmə deyil. Nəticələr yalnız istinad xarakterlidir.</p>
+        <p>AI analysis is for entertainment purposes and is not a professional psychological assessment. Results are for reference only.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2><span class="emoji">📢</span> Reklamlar və Üçüncü Tərəf Xidmətləri / Advertising & Third-Party Services</h2>
+      <p>PersonaX pulsuz xidmət təqdim etmək üçün reklam göstərir. Reklamlar <strong>Appodeal</strong> mediation platforması vasitəsilə göstərilir və o, AdMob, Meta Audience Network, BidMachine, AppLovin və digər reklam şəbəkələri ilə işləyir.</p>
+      <p>PersonaX displays advertisements to provide its free service. Ads are served through the <strong>Appodeal</strong> mediation platform, which works with AdMob, Meta Audience Network, BidMachine, AppLovin, and other ad networks.</p>
+
+      <p><strong>Reklam məqsədilə toplanan məlumatlar / Data collected for advertising:</strong></p>
+      <ul>
+        <li><strong>Reklam ID-si (Advertising ID)</strong> — Android Reklam ID-si (AAID) və ya iOS IDFA / Android Advertising ID (AAID) or iOS IDFA</li>
+        <li><strong>IP ünvanı / IP address</strong> — təxmini coğrafi yer və fırıldaqçılığın qarşısının alınması üçün / for approximate location and fraud prevention</li>
+        <li>Cihaz məlumatları (model, OS versiyası, dil) / Device info (model, OS version, language)</li>
+        <li>Tətbiq istifadəsi və reklam qarşılıqlı əlaqəsi / App usage and ad interaction events</li>
+      </ul>
+
+      <p>Bu məlumatlar fərdiləşdirilmiş reklam, frekans məhdudiyyəti, fırıldaqçılığın qarşısının alınması və analitika üçün istifadə olunur.</p>
+      <p>This data is used for personalized ads, frequency capping, fraud prevention, and analytics.</p>
+
+      <div class="highlight">
+        <p><strong>Üçüncü tərəf gizlilik siyasətləri / Third-party privacy policies:</strong></p>
+        <p>• Appodeal: <a href="https://www.appodeal.com/privacy-policy/" target="_blank">https://www.appodeal.com/privacy-policy/</a></p>
+        <p>• Google AdMob: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></p>
+        <p>• Meta Audience Network: <a href="https://www.facebook.com/about/privacy/" target="_blank">https://www.facebook.com/about/privacy/</a></p>
+      </div>
+
+      <p><strong>İcazə və imtina / Consent and opt-out:</strong></p>
+      <ul>
+        <li>AB / EEA istifadəçilərinə ilk açılışda GDPR icazə pəncərəsi göstərilir (Google UMP vasitəsilə) / EU / EEA users are shown a GDPR consent dialog on first launch (via Google UMP)</li>
+        <li>iOS-da App Tracking Transparency (ATT) sorğusu göstərilir / On iOS, an App Tracking Transparency (ATT) prompt is shown</li>
+        <li>Android: <em>Tənzimləmələr → Google → Reklamlar → Reklam ID-sini sıfırla / silmək</em> / Android: <em>Settings → Google → Ads → Reset / Delete advertising ID</em></li>
+        <li>iOS: <em>Tənzimləmələr → Gizlilik → Tracking</em> / iOS: <em>Settings → Privacy → Tracking</em></li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="emoji">🔒</span> Məlumatların Qorunması / Data Protection</h2>
+      <p>Məlumatlarınızın təhlükəsizliyini təmin etmək üçün aşağıdakı tədbirləri görürük / We take the following measures to ensure your data security:</p>
+      <ul>
+        <li>HTTPS ilə şifrələnmiş əlaqə / Encrypted connection via HTTPS</li>
+        <li>Serverimizdə istifadəçi bazası yoxdur; daxil etdiyiniz mətn və şəkillər sorğu emal edildikdən sonra serverimizdə saxlanılmır / Our server has no user database; the text and images you submit are not stored on our server after the request is processed</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="emoji">🚫</span> Məlumatların Paylaşılması / Data Sharing</h2>
+      <p>Biz şəxsi məlumatlarınızı üçüncü tərəflərə <strong>satmırıq</strong>, <strong>icarəyə vermirik</strong> və ya <strong>ticarət məqsədilə paylaşmırıq</strong>.</p>
+      <p>We do <strong>not sell</strong>, <strong>rent</strong>, or <strong>share for commercial purposes</strong> your personal data with third parties.</p>
+      <p>Məlumatlar yalnız aşağıdakı hallarda paylaşıla bilər / Data may only be shared in the following cases:</p>
+      <ul>
+        <li>Emal üçün mesaj mətnləri və ekran görüntüləri Google Gemini API-yə göndərilir / Message texts and screenshots are sent to the Google Gemini API for processing</li>
+        <li>Qanunla tələb olunan hallarda / When required by law</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="emoji">💾</span> Məlumatların Saxlanması / Data Retention</h2>
+      <ul>
+        <li>Analiz tarixçəsi, dil və tema yalnız cihazınızda saxlanılır / Analysis history, language and theme are stored only on your device</li>
+        <li>Tarixçəni tətbiqdə, qalan məlumatları tətbiqi silməklə silə bilərsiniz / You can delete history in the app, and the rest by uninstalling the app</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2><span class="emoji">👤</span> İstifadəçi Hüquqları / User Rights</h2>
+      <p>Siz aşağıdakı hüquqlara maliksiniz / You have the following rights:</p>
+      <ul>
+        <li>Məlumatlarınıza daxil olmaq / Access your data</li>
+        <li>Məlumatlarınızın düzəldilməsini tələb etmək / Request correction of your data</li>
+        <li>Məlumatlarınızın silinməsini tələb etmək / Request deletion of your data</li>
+        <li>Analiz tarixçənizi silmək / Delete your analysis history</li>
+      </ul>
+      <p style="margin-top:12px;"><strong>Köhnə hesabı və məlumatları silmək / Delete an old account and data:</strong> <a href="delete-account.html" style="color:#ec4899;font-weight:600;">Delete account / Hesabı sil</a></p>
+    </div>
+
+    <div class="section">
+      <h2><span class="emoji">👶</span> Uşaqların Məxfiliyi / Children's Privacy</h2>
+      <p>PersonaX 16 yaşından kiçik uşaqlar üçün nəzərdə tutulmayıb. Biz bilərək 16 yaşından kiçik uşaqlardan şəxsi məlumat toplamırıq.</p>
+      <p>PersonaX is not intended for children under 16. We do not knowingly collect personal information from children under 16.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="emoji">🔄</span> Dəyişikliklər / Changes</h2>
+      <p>Bu gizlilik siyasəti vaxtaşırı yenilənə bilər. Dəyişikliklər bu səhifədə dərc ediləcək.</p>
+      <p>This privacy policy may be updated from time to time. Changes will be published on this page.</p>
+    </div>
+
+    <div class="section">
+      <h2><span class="emoji">📧</span> Əlaqə / Contact</h2>
+      <p>Gizlilik siyasəti ilə bağlı suallarınız varsa, bizimlə əlaqə saxlayın:</p>
+      <p>If you have questions about the privacy policy, contact us:</p>
+      <div class="highlight">
+        <p>📧 E-poçt / Email: <a href="mailto:personax.app@gmail.com">personax.app@gmail.com</a></p>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>© 2026 PersonaX. Bütün hüquqlar qorunur / All rights reserved.</p>
+    </div>
+  </div>
+</body>
+</html>

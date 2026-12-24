@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PersonaX - Delete Account / Hesabı Sil</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #0f0f1e 0%, #1a1a2e 100%);
+      color: #e5e7eb;
+      min-height: 100vh;
+      padding: 24px;
+      line-height: 1.6;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 20px;
+    }
+    h1 { font-size: 28px; margin-bottom: 8px; background: linear-gradient(135deg,#ec4899,#7c3aed); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    h2 { font-size: 20px; margin: 20px 0 10px; color: #f3f4f6; }
+    p, li { color: #d1d5db; margin-bottom: 8px; }
+    ul, ol { padding-left: 22px; margin-bottom: 12px; }
+    .meta { color: #9ca3af; font-size: 14px; margin-bottom: 16px; }
+    .warn {
+      background: rgba(239,68,68,0.12);
+      border: 1px solid rgba(239,68,68,0.4);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      color: #fecaca;
+    }
+    .ok {
+      background: rgba(16,185,129,0.12);
+      border: 1px solid rgba(16,185,129,0.4);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      color: #a7f3d0;
+    }
+    a { color: #ec4899; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code { background: rgba(255,255,255,0.08); padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+    .btn {
+      display: inline-block;
+      background: linear-gradient(135deg,#ec4899,#7c3aed);
+      color: #fff;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 600;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Hesabı və Məlumatları Sil / Delete Account & Data</h1>
+      <p class="meta">PersonaX • Last updated: 2026</p>
+
+      <p>PersonaX hesabınız varsa, onun və əlaqəli məlumatların silinməsini aşağıdakı kimi istəyə bilərsiniz. Tətbiqin yeni versiyaları hesab tələb etmir.</p>
+      <p>If you have a PersonaX account, you can request deletion of it and its associated data as described below. New versions of the app do not use accounts.</p>
+
+      <h2>🔹 Cihazdakı məlumatlar / Data on your device</h2>
+      <p>Analiz tarixçəsi və tənzimləmələr yalnız cihazınızda saxlanılır. Analizləri Tarixçə bölməsindən, qalan hər şeyi isə tətbiqin məlumatlarını təmizləməklə və ya tətbiqi silməklə silə bilərsiniz.</p>
+      <p>Analysis history and settings are stored only on your device. Delete analyses from the History tab, or remove everything by clearing the app's data or uninstalling the app.</p>
+
+      <h2>🔹 Hesabın silinməsi / Delete your account</h2>
+      <p>Hesabınızın silinməsi üçün bu e-poçt ünvanına müraciət göndərin:</p>
+      <p>To have your account deleted, send a request to:</p>
+      <p><a class="btn" href="mailto:personax.app@gmail.com?subject=Account%20Deletion%20Request&body=Hello%2C%0A%0AI%20would%20like%20to%20permanently%20delete%20my%20PersonaX%20account%20and%20all%20associated%20data.%0A%0AMy%20account%20email%3A%20%5Byour%20email%5D%0A%0AThank%20you.">📧 personax.app@gmail.com</a></p>
+      <p class="meta">Mövzu / Subject: <code>Account Deletion Request</code><br>
+      Məktubda hesabınızın e-poçt ünvanını qeyd edin. / Include your account email address in the message.</p>
+      <p>Müraciətiniz <strong>7 iş günü</strong> ərzində emal olunacaq. / Your request will be processed within <strong>7 business days</strong>.</p>
+
+      <h2>🔹 Silinəcək məlumatlar / Data that will be deleted</h2>
+      <ul>
+        <li>Hesab profili (e-poçt, ad, avatar) / Account profile (email, name, avatar)</li>
+        <li>Autentifikasiya məlumatları (şifrə hash-i, Google ID) / Authentication data (password hash, Google ID)</li>
+        <li>VIP statusu / VIP status</li>
+        <li>Yaradılma və yeniləmə tarixləri / Account creation and update timestamps</li>
+      </ul>
+
+      <h2>🔹 Saxlanılan məlumatlar / Data that may be retained</h2>
+      <ul>
+        <li>Anonim analitika məlumatları (şəxsən sizinlə əlaqəli deyil) / Anonymous analytics data (not linked to you personally)</li>
+        <li>Qanuni öhdəliklər səbəbindən saxlanılan loglar (maksimum 90 gün) / Server logs retained for legal compliance (max 90 days)</li>
+      </ul>
+      <p class="meta">Qeyd: AI analiz nəticələri serverdə saxlanılmır — yalnız sessiya zamanı emal olunur. / Note: AI analysis results are not stored on the server — they are processed only during the session.</p>
+
+      <p style="margin-top:20px;"><a href="privacy-policy.html">← Gizlilik Siyasətinə qayıt / Back to Privacy Policy</a></p>
+    </div>
+  </div>
+</body>
+</html>
